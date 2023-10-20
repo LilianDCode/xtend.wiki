@@ -1,1 +1,8 @@
-Welcome to the xtend wiki!
+
+- [Home](Home)
+
+- [Presentation](presentation)
+
+- [Architecture](architecture)
+
+- [Plugins](plugins)
